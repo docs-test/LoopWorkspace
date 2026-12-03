@@ -13,7 +13,7 @@ jobs:
   # Builds Loop
   build:
     name: Build
-    runs-on: xcode-27-xlarge
+    runs-on: xcode-27
     permissions:
       contents: write
     steps:
