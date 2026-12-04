@@ -190,7 +190,7 @@ jobs:
   build:
     name: Build
     needs: [check_certs, check_status]
-    runs-on: xcode-27
+    runs-on: macos-26-intel
     permissions:
       contents: write
     if:
@@ -199,8 +199,9 @@ jobs:
         (vars.SCHEDULED_BUILD != 'false' && needs.check_status.outputs.IS_SECOND_IN_MONTH == 'true') ||
         (vars.SCHEDULED_SYNC != 'false' && needs.check_status.outputs.NEW_COMMITS == 'true' )
     steps:
-      - name: Select Xcode version
-        run: "sudo xcode-select --switch /Applications/Xcode_27.1.app/Contents/Developer"
+      - name: Show Xcode version
+        # Test only: macos-26-intel has no Xcode 27; use the image's default Xcode
+        run: xcodebuild -version
 
       - name: Checkout Repo for building
         uses: actions/checkout@v5
