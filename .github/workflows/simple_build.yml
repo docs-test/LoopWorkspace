@@ -13,12 +13,13 @@ jobs:
   # Builds Loop
   build:
     name: Build
-    runs-on: xcode-27
+    # Intel macOS 26 runner; uses the image's default Xcode (26.x). Xcode 27 images are Apple Silicon only.
+    runs-on: macos-26-intel
     permissions:
       contents: write
     steps:
-      - name: Select Xcode version
-        run: "sudo xcode-select --switch /Applications/Xcode_27.1.app/Contents/Developer"
+      - name: Show Xcode version
+        run: xcodebuild -version
 
       - name: Checkout Repo for building
         uses: actions/checkout@v5
