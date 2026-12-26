@@ -1,4 +1,4 @@
-name: 4. Build Loop
+name: Do Not Use Build Loop
 run-name: Build Loop (${{ github.ref_name }})
 on:
   workflow_dispatch:
