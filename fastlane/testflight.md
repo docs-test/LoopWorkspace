@@ -8,7 +8,9 @@ These instructions allow you to build your app without having access to a Mac.
 * You do not need to worry about specific Xcode/Mac versions for a given iOS
 
 ## **Automatic Builds**
-> 
+
+> **Do not rely on automatic builds.** GitHub disables this action for most people. If "4. Build Loop" shows as disabled, click "Enable workflow", then run it by hand. Build at least once every 90 days, before your TestFlight app expires.
+>
 > The browser build **defaults to** automatically updating and building a new version of Loop according to this schedule:
 > - automatically checks for updates weekly and if updates are found, it will build a new version of the app
 >   - even when there are no updates, it builds on the second Sunday of the month
