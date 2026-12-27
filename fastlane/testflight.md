@@ -202,6 +202,7 @@ Once a year, you will get an email from Apple indicating your certificate will e
 1. On the right side, click "Run Workflow", and tap the green `Run workflow` button.
 1. You have some time now. Go enjoy a coffee. The build should take about 20-30 minutes.
 1. Your app should eventually appear on [App Store Connect](https://appstoreconnect.apple.com/apps).
+    > **If the build fails with "The job was not acquired by Runner":** GitHub had no Mac free to build your app. Nothing is wrong with your setup or your secrets, and you don't need to change anything. Try again later; it may take several tries.
 1. For each phone/person you would like to support Loop on:
     * Add them in [Users and Access](https://appstoreconnect.apple.com/access/users) on App Store Connect.
     * Add them to your TestFlight Internal Testing group.
