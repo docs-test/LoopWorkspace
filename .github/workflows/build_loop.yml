@@ -264,6 +264,15 @@ jobs:
           # Several patches may be added per submodule.
           # Adding comments (#) may be useful to easily tell the individual patches apart.
 
+          /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/loopandlearn/lnl-scripts/main/CustomizationSelect.sh)" \
+              no_auth \
+              profiles \
+              remote_carb_edit \
+              future_carbs_4h \
+              negative_insulin \
+              basal_lock \
+              remote_window
+
       # Patch Fastlane Match to not print tables
       - name: Patch Match Tables
         run: |
