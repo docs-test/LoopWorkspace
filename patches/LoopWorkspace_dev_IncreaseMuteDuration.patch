@@ -1,0 +1,13 @@
+diff --git a/Loop/Loop/Managers/AlertMuter.swift b/Loop/Loop/Managers/AlertMuter.swift
+index 4f47445e..628e6f51 100644
+--- a/Loop/Loop/Managers/AlertMuter.swift
++++ b/Loop/Loop/Managers/AlertMuter.swift
+@@ -78,7 +78,7 @@ public class AlertMuter: ObservableObject {
+ 
+     private lazy var cancellables = Set<AnyCancellable>()
+ 
+-    static var allowedDurations: [TimeInterval] { [.minutes(30), .hours(1), .hours(2), .hours(4)] }
++    static var allowedDurations: [TimeInterval] { [.minutes(30), .hours(1), .hours(2), .hours(4), .hours(8), .hours(12)] }
+ 
+     init(configuration: Configuration = Configuration()) {
+         self.configuration = configuration
